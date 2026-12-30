@@ -1,0 +1,1 @@
+import{t as e}from"./site.DGtuK8qx.js";var t=new URL(window.location.href);document.querySelectorAll(`a.whatsapp`).forEach(n=>{n.href=e(t,n.dataset.topic)});

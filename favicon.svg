@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>LedgerMan</title>
+  <path fill="#11212a" d="M0 13Q0 0 13 0H30V30H0ZM34 0H51Q64 0 64 13V30H34ZM0 34H30V64H13Q0 64 0 51Z"/>
+  <path fill="#147505" d="M34 34H64V51Q64 64 51 64H34Z"/>
+  <g fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round">
+    <path d="M20.5 9.5C18 7 9.5 6.8 9.5 11.4S21 13.4 21 18.6C21 23.3 12.7 23.6 9 20.3M15 5V8M15 22V25"/>
+    <path d="M42 22 56 8"/>
+    <path d="M21.5 42Q19 40 16.5 40C7 40 7 58 16.5 58Q19 58 21.5 56M7.5 46.5H17M7.5 51.5H17" stroke-width="3.1"/>
+    <path stroke="white" d="M41.5 45H56.5M41.5 53H56.5" stroke-width="4"/>
+  </g>
+  <g fill="white"><circle cx="43" cy="9" r="3"/><circle cx="55" cy="21" r="3"/></g>
+</svg>
